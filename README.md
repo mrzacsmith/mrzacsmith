@@ -20,7 +20,7 @@ const readme = {
     database: ["mongo", "firestore", "redis", "nosql", "sql", "supabase"],
     deployment: ["google cloud platform", "firebase", "netlify", "heroku"],
     serverless: ["cloud functions", "firebase", "netlify functions", "supabase"],
-    automation: ["make.com", "open ai", "google", "slack", "anthropic", "custom gpt"],
+    automation: ["make.com", "open ai", "google", "slack", "anthropic", "custom gpt", "claude code"],
     ai: ["langchain", "langsmith", "langserve", "claude", "cursor/claude code", "ollama", "ai studio", "grok"],
     cliAgentTools: ["code review cli", "cursor rules cli"],
     cms: ["ghost cms"],
