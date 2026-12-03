@@ -42,10 +42,10 @@ const readme = {
     gauntletApply: "https://apply.gauntletai.com",
     digitalThoughtLabs: "https://digitalthoughtlabs.com",
     buildBenchMark: "https://digitalthoughtlabs.com/buildbench",
-    autoCSuite: "https://autocsite",
+    autoCSuite: "https://autocsite.com",
     sendmea: "https://sendmea.io",
-    rankrebel: "https://rankrebel.io",
-    ship12: "https://ship12.codeshockai.com"
+    rankRebel: "https://rankrebel.io",
+    verdadTalentGroup: "https://verdadtalent.com"
   },
   challenge: {
     gauntlet: "Principal AI Engineer at Gauntlet AI — helping train the best AI engineers in the world.",
